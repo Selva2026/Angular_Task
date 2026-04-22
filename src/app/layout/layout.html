@@ -1,0 +1,18 @@
+
+
+
+
+
+<div class="d-flex align-items-start w-100 min-vh-100 ">
+  <app-sidebar class="position-sticky top-0 flex-shrink-0 align-self-start vh-100 bg-white "></app-sidebar>
+
+  <div class="flex-fill min-vh-100 ">
+    <div class="position-sticky top-0 bg-white" style="z-index: 1020;">
+      <app-navbar></app-navbar>
+    </div>
+
+    <div class="w-100 h-100 overflow-x-hidden border border-dark p-3">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
