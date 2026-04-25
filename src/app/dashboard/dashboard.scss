@@ -47,3 +47,17 @@ hr{
     background: #2c1069;
 background: linear-gradient(133deg, rgba(44, 16, 105, 1) 32%, rgba(73, 24, 150, 1) 54%, rgba(65, 27, 125, 1) 67%);
 }
+.revenue{
+    color: #1c8e08;
+}
+.card-glow {
+    box-shadow: 
+        0 0 10px rgba(13,110,253,0.4),
+        0 0 20px rgba(13,110,253,0.2);
+}
+.card-glow:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
